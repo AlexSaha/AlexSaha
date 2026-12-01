@@ -1,5 +1,5 @@
 - Hello! I’m Alex.
-- Professional Mainframe & REST API Developer with 6 years of experience.
+- Professional COBOL/Mainframe developer with 6 years of experience.
 - Hobbyist IOS Developer.
 - Portfolio Website: [www.AlexanderSaha.com](https://www.AlexanderSaha.com)
 
